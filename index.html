@@ -49,18 +49,16 @@
     
     <style>
         body {
-            background-color: #f8fafc; /* Nền xám rất nhạt/trắng */
+            background-color: #f8fafc;
             color: #0f172a;
             overflow-x: hidden;
         }
         
-        /* Custom Smooth Scrollbar */
         ::-webkit-scrollbar { width: 6px; }
         ::-webkit-scrollbar-track { background: #f1f5f9; }
         ::-webkit-scrollbar-thumb { background: #3b82f6; border-radius: 10px; }
         ::-webkit-scrollbar-thumb:hover { background: #2563eb; }
 
-        /* Glassmorphism & UI Effects */
         .glass-card {
             background: rgba(255, 255, 255, 0.7);
             backdrop-filter: blur(12px);
@@ -82,7 +80,6 @@
             border-bottom: 1px solid rgba(226, 232, 240, 0.8);
         }
 
-        /* Scroll Reveal Utility */
         .reveal {
             opacity: 0;
             transform: translateY(40px);
@@ -93,7 +90,6 @@
             transform: translateY(0);
         }
 
-        /* Abstract Gradient Background Objects */
         .bg-shape {
             position: absolute;
             filter: blur(100px);
@@ -118,24 +114,23 @@
                     </svg>
                 </div>
                 <div>
-                    <span class="font-sans text-lg font-bold tracking-wider text-slate-900 uppercase">N.T.NHUNG</span>
+                    <span class="font-sans text-lg font-bold tracking-wider text-slate-900 uppercase">NGUYỄN THỊ NHUNG</span>
                     <p class="font-mono text-[9px] tracking-[0.2em] text-brand-600 uppercase">Odonto-Stomatology</p>
                 </div>
             </a>
 
             <div class="hidden md:flex items-center space-x-8">
                 <a href="#trang-chu" class="text-xs font-bold tracking-widest text-slate-900 hover:text-brand-600 transition-colors uppercase">Giới Thiệu</a>
-                <a href="#danh-muc-bai-tap" class="text-xs font-bold tracking-widest text-slate-500 hover:text-brand-600 transition-colors uppercase">Hồ Sơ PDF</a>
-                <a href="#ky-nang" class="text-xs font-bold tracking-widest text-slate-500 hover:text-brand-600 transition-colors uppercase">Kỹ Năng</a>
-                <a href="#muc-tieu" class="text-xs font-bold tracking-widest text-slate-500 hover:text-brand-600 transition-colors uppercase">Tầm Nhìn</a>
-                <a href="#lien-he" class="px-5 py-2 rounded-full border border-brand-200 bg-brand-50 text-xs font-bold tracking-widest text-brand-600 hover:bg-brand-500 hover:text-white hover:border-brand-500 transition-all uppercase shadow-sm">Liên Hệ</a>
+                <a href="#danh-muc-bai-tap" class="text-xs font-bold tracking-widest text-slate-500 hover:text-brand-600 transition-colors uppercase">Dự Án học tập</a>
+                <a href="#ky-nang" class="text-xs font-bold tracking-widest text-slate-500 hover:text-brand-600 transition-colors uppercase">Kỹ Năng số</a>
+                <a href="#tong-ket" class="text-xs font-bold tracking-widest text-slate-500 hover:text-brand-600 transition-colors uppercase">Tổng Kết</a>
             </div>
         </div>
     </nav>
 
     <main>
-        <section id="trang-chu" class="min-h-[100vh] flex flex-col items-center justify-center text-center px-6 max-w-5xl mx-auto pt-20">
-            <div class="space-y-10 w-full reveal">
+        <section id="trang-chu" class="min-h-[100vh] flex flex-col items-center justify-center text-center px-6 max-w-5xl mx-auto pt-24 pb-12">
+            <div class="space-y-8 w-full reveal">
                 <div class="inline-flex items-center space-x-3 rounded-full border border-brand-200 bg-white px-5 py-2 text-xs font-medium text-brand-700 shadow-sm">
                     <span class="relative flex h-2.5 w-2.5">
                         <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
@@ -145,150 +140,199 @@
                 </div>
                 
                 <h1 class="font-sans text-5xl font-extrabold tracking-tight text-slate-900 sm:text-7xl xl:text-[5rem] leading-[1.1]">
-                    NƠI NỤ CƯỜI<br>
-                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-indigo-600">ĐƯỢC KIẾN TẠO.</span>
+                    TRANG WEB BÁO CÁO<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-indigo-600">PORTFOLIO HỌC TẬP.</span>
                 </h1>
                 
-                <p class="mx-auto max-w-2xl text-base sm:text-lg leading-relaxed text-slate-600 font-light">
-                    Xin chào! Tôi là <strong class="text-slate-900 font-semibold">NGUYỄN THỊ NHUNG</strong>, sinh viên chuyên ngành Bác sĩ Răng Hàm Mặt. Đây là không gian kỹ thuật số lưu trữ toàn bộ hành trình nghiên cứu khoa học, báo cáo lâm sàng và tầm nhìn y khoa của tôi.
-                </p>
+                <div class="mx-auto max-w-3xl text-base sm:text-lg leading-relaxed text-slate-600 font-light space-y-4">
+                    <p>
+                        Xin chào! Tôi là <strong class="text-slate-900 font-semibold">NGUYỄN THỊ NHUNG</strong>, sinh viên chuyên ngành <strong class="text-brand-600 font-medium">Bác sĩ Răng Hàm Mặt</strong>. Nơi đây lưu trữ toàn bộ hành trình rèn luyện kỹ năng số, nghiên cứu khoa học và báo cáo học thuật chuyên sâu của tôi.
+                    </p>
+                    <p class="text-sm bg-slate-100/80 rounded-2xl p-3 border border-slate-200 text-slate-700 italic">
+                        <strong>✨ Sở thích cá nhân:</strong> Nghiên cứu y văn lâm sàng quốc tế, cập nhật xu hướng công nghệ nha khoa số hóa (Digital Dentistry), và tham gia các chiến dịch tình nguyện chăm sóc sức khỏe răng miệng cộng đồng.
+                    </p>
+                </div>
 
-                <div class="flex flex-wrap items-center justify-center gap-10 sm:gap-20 pt-8 border-t border-slate-200 mt-8">
+                <div class="mx-auto max-w-2xl p-5 rounded-2xl border border-brand-200 bg-brand-50/50 text-left shadow-sm">
+                    <h3 class="font-sans font-bold text-sm text-brand-900 uppercase tracking-wider mb-2 flex items-center gap-2">
+                        🎯 Mục Tiêu Của Portfolio
+                    </h3>
+                    <p class="text-xs text-slate-700 leading-relaxed">
+                        Hệ thống này được xây dựng nhằm mục đích <strong>thể hiện các kỹ năng số đã tích lũy</strong> trong suốt quá trình học tập, đồng thời đóng vai trò làm không gian số hóa để <strong>lưu trữ trực quan các sản phẩm cá nhân</strong>, giúp dễ dàng truy cập công khai, chia sẻ dữ liệu nghiên cứu và tự đánh giá năng lực phát triển của bản thân.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-10 sm:gap-20 pt-6 border-t border-slate-200 mt-6">
                     <div class="space-y-1">
                         <p class="font-sans text-4xl sm:text-5xl font-bold text-slate-900">100%</p>
                         <p class="font-mono text-[10px] text-slate-500 uppercase tracking-widest">Sự Kiên Trì</p>
                     </div>
                     <div class="space-y-1">
                         <p class="font-sans text-4xl sm:text-5xl font-bold text-brand-600">06</p>
-                        <p class="font-mono text-[10px] text-slate-500 uppercase tracking-widest">Dự Ân Nghiên Cứu</p>
+                        <p class="font-mono text-[10px] text-slate-500 uppercase tracking-widest">Sản Phẩm Học Tập</p>
                     </div>
                     <div class="space-y-1">
-                        <p class="font-sans text-4xl sm:text-5xl font-bold text-slate-900">2510</p>
+                        <p class="font-sans text-4xl sm:text-5xl font-bold text-slate-900">25100327</p>
                         <p class="font-mono text-[10px] text-slate-500 uppercase tracking-widest">Mã Số Sinh Viên</p>
                     </div>
-                </div>
-
-                <div class="pt-8 flex justify-center animate-bounce mt-10">
-                    <a href="#danh-muc-bai-tap" class="text-slate-400 hover:text-brand-600 transition-colors">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
-                    </a>
                 </div>
             </div>
         </section>
 
-        <section id="danh-muc-bai-tap" class="min-h-screen flex flex-col justify-center border-t border-slate-200 bg-slate-50/50 px-6 py-24 relative">
+        <section id="muc-tieu" class="py-16 px-6 border-t border-slate-200 bg-white">
+            <div class="mx-auto max-w-5xl text-center space-y-8">
+                <div class="space-y-2 reveal">
+                    <p class="font-mono text-xs tracking-[0.3em] text-brand-600 uppercase">// LEARNING ORIENTATION</p>
+                    <h2 class="font-sans text-3xl font-bold text-slate-900 sm:text-4xl">Định Hướng Phát Triển Cá Nhân</h2>
+                </div>
+                
+                <div class="grid grid-cols-1 gap-6 md:grid-cols-3 pt-4">
+                    <div class="glass-card p-6 rounded-3xl flex flex-col items-center text-center space-y-4 reveal">
+                        <div class="h-12 w-12 rounded-xl bg-brand-100 border border-brand-200 flex items-center justify-center text-brand-600 text-lg font-bold shadow-sm">01</div>
+                        <h4 class="text-lg font-bold text-slate-900">Giai Đoạn Nền Tảng</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Nắm vững 100% kiến thức cơ sở chuyên ngành Răng Hàm Mặt tại ĐHQGHN kết hợp thành thạo các chứng chỉ tin học ứng dụng.</p>
+                    </div>
+
+                    <div class="glass-card p-6 rounded-3xl flex flex-col items-center text-center space-y-4 reveal" style="transition-delay: 100ms;">
+                        <div class="h-12 w-12 rounded-xl bg-indigo-100 border border-indigo-200 flex items-center justify-center text-indigo-600 text-lg font-bold shadow-sm">02</div>
+                        <h4 class="text-lg font-bold text-slate-900">Ứng Dụng Công Nghệ Số</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Nghiên cứu ứng dụng công nghệ AI và mô hình số hóa 3D trong việc chẩn đoán hình ảnh và thiết kế phác đồ chỉnh nha thẩm mỹ.</p>
+                    </div>
+
+                    <div class="glass-card p-6 rounded-3xl flex flex-col items-center text-center space-y-4 reveal" style="transition-delay: 200ms;">
+                        <div class="h-12 w-12 rounded-xl bg-emerald-100 border border-emerald-200 flex items-center justify-center text-emerald-600 text-lg font-bold shadow-sm">03</div>
+                        <h4 class="text-lg font-bold text-slate-900">Tầm Nhìn Y Khoa</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Phát triển thành bác sĩ có chuyên môn cao, hướng đến xây dựng phòng khám độc lập tiêu chuẩn quốc tế lấy bệnh nhân làm trung tâm.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="danh-muc-bai-tap" class="min-h-screen flex flex-col justify-center border-t border-slate-200 bg-slate-50/50 px-6 py-20 relative">
             <div class="mx-auto max-w-7xl w-full">
-                <div class="mb-16 space-y-4 text-center reveal">
+                <div class="mb-12 space-y-3 text-center reveal">
                     <p class="font-mono text-xs tracking-[0.3em] text-brand-600 uppercase flex items-center justify-center gap-4">
                         <span class="w-8 h-px bg-brand-300"></span>
                         Academic Works
                         <span class="w-8 h-px bg-brand-300"></span>
                     </p>
-                    <h2 class="font-sans text-3xl font-bold text-slate-900 sm:text-5xl">Hệ Thống Báo Cáo Chuyên Sâu</h2>
-                    <p class="mx-auto text-sm text-slate-600 max-w-2xl mt-4">Nền tảng số hóa các bài thực hành và nghiên cứu y khoa. Bấm trực tiếp vào Card để khởi chạy trình xem dữ liệu tương tác.</p>
+                    <h2 class="font-sans text-3xl font-bold text-slate-900 sm:text-4xl">Trang Dự Án & Sản Phẩm Học Tập</h2>
+                    <p class="mx-auto text-xs text-slate-600 max-w-xl mt-2">Báo cáo tiến trình học tập được chuẩn hóa. Nhấp vào các thẻ bài tập để xem tệp đính kèm tương tác.</p>
                 </div>
 
-                <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                     
-                    <div onclick="openModal('Bài Thực Hành Số 1: Tổng Quan Hệ Thống Nha Khoa', 'bai1.pdf')" class="group glass-card overflow-hidden rounded-3xl cursor-pointer reveal">
-                        <div class="relative h-56 w-full overflow-hidden bg-slate-200">
-                            <div class="absolute inset-0 bg-brand-500/10 mix-blend-multiply z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=500" alt="Báo cáo 1" class="h-full w-full object-cover opacity-80 grayscale group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700">
-                            <div class="absolute top-4 left-4 z-20 rounded-md bg-white/90 backdrop-blur-md border border-slate-200 px-3 py-1 font-mono text-[10px] font-bold uppercase text-slate-900 tracking-wider shadow-sm">BÀI 01</div>
+                    <div onclick="openModal('Bài tập 1: Quản lý tệp tin và thư mục trên Windows', 'bai1.pdf')" class="group glass-card overflow-hidden rounded-3xl cursor-pointer reveal">
+                        <div class="relative h-48 w-full overflow-hidden bg-slate-200">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=600" alt="Báo cáo 1" class="h-full w-full object-cover opacity-80 grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500">
+                            <div class="absolute top-3 left-3 z-20 rounded-md bg-white/95 px-2 py-1 font-mono text-[9px] font-bold text-slate-900 shadow-sm">BÀI TẬP 1</div>
                         </div>
-                        <div class="p-6 space-y-3">
-                            <h3 class="font-sans text-xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors">Tổng Quan Hệ Thống</h3>
-                            <p class="text-sm text-slate-600 line-clamp-2 leading-relaxed">Khởi tạo cấu trúc dữ liệu nền tảng, quản lý hồ sơ bệnh án nha khoa chi tiết và bảo mật thông tin bệnh nhân.</p>
-                            <div class="flex items-center justify-between pt-4 border-t border-slate-200 mt-4">
-                                <span class="text-xs text-slate-500 bg-slate-100 px-2 py-1 rounded">Format: PDF</span>
-                                <span class="text-xs text-brand-600 font-bold tracking-widest uppercase flex items-center gap-1 group-hover:translate-x-1 transition-transform">Xem File <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></span>
+                        <div class="p-5 space-y-2">
+                            <h3 class="font-sans text-base font-bold text-slate-900 group-hover:text-brand-600 transition-colors">Bài 1: Quản lý tệp tin trên Windows</h3>
+                            <div class="text-xs text-slate-600 space-y-1 pt-1 border-t border-slate-100">
+                                <p><strong>🎯 Mục tiêu:</strong> Nắm vững các thao tác cơ bản với tệp tin và thư mục (tạo, đổi tên, sao chép, di chuyển, xóa) trên hệ điều hành Windows để quản lý dữ liệu học tập và nghiên cứu khoa học một cách có hệ thống.</p>
+                                <p><strong>📝 Tóm tắt cách làm:</strong> Mở File Explorer, tạo thư mục theo cú pháp tên chỉ định, tạo tệp văn bản. Thực hành rèn luyện các thao tác tổ hợp phím cơ bản: Copy/Paste, Cut/Paste, đưa dữ liệu vào Thùng rác, khôi phục tệp và xóa vĩnh viễn.</p>
+                            </div>
+                            <div class="flex items-center justify-between pt-2 text-[11px]">
+                                <span class="text-slate-500 bg-slate-100 px-2 py-0.5 rounded">PDF đính kèm</span>
+                                <span class="text-brand-600 font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Xem File ➔</span>
                             </div>
                         </div>
                     </div>
 
-                    <div onclick="openModal('Bài Thực Hành Số 2: Sơ Đồ Nghiệp Vụ Lâm Sàng', 'bai2.pdf')" class="group glass-card overflow-hidden rounded-3xl cursor-pointer reveal" style="transition-delay: 100ms;">
-                        <div class="relative h-56 w-full overflow-hidden bg-slate-200">
-                            <div class="absolute inset-0 bg-brand-500/10 mix-blend-multiply z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=500" alt="Báo cáo 2" class="h-full w-full object-cover opacity-80 grayscale group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700">
-                            <div class="absolute top-4 left-4 z-20 rounded-md bg-white/90 backdrop-blur-md border border-slate-200 px-3 py-1 font-mono text-[10px] font-bold uppercase text-slate-900 tracking-wider shadow-sm">BÀI 02</div>
+                    <div onclick="openModal('Bài tập 2: Khai thác dữ liệu học thuật - Tế bào gốc tủy răng', 'bai2.pdf')" class="group glass-card overflow-hidden rounded-3xl cursor-pointer reveal" style="transition-delay: 50ms;">
+                        <div class="relative h-48 w-full overflow-hidden bg-slate-200">
+                            <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&q=80&w=600" alt="Báo cáo 2" class="h-full w-full object-cover opacity-80 grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500">
+                            <div class="absolute top-3 left-3 z-20 rounded-md bg-white/95 px-2 py-1 font-mono text-[9px] font-bold text-slate-900 shadow-sm">BÀI TẬP 2</div>
                         </div>
-                        <div class="p-6 space-y-3">
-                            <h3 class="font-sans text-xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors">Sơ Đồ Lâm Sàng</h3>
-                            <p class="text-sm text-slate-600 line-clamp-2 leading-relaxed">Phân tích quy trình tiếp đón bệnh nhân và xây dựng luồng điều trị răng miệng chuyên nghiệp, tối ưu hóa thời gian.</p>
-                            <div class="flex items-center justify-between pt-4 border-t border-slate-200 mt-4">
-                                <span class="text-xs text-slate-500 bg-slate-100 px-2 py-1 rounded">Format: PDF</span>
-                                <span class="text-xs text-brand-600 font-bold tracking-widest uppercase flex items-center gap-1 group-hover:translate-x-1 transition-transform">Xem File <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></span>
+                        <div class="p-5 space-y-2">
+                            <h3 class="font-sans text-base font-bold text-slate-900 group-hover:text-brand-600 transition-colors">Bài 2: Khai thác dữ liệu học thuật</h3>
+                            <div class="text-xs text-slate-600 space-y-1 pt-1 border-t border-slate-100">
+                                <p><strong>🎯 Mục tiêu:</strong> Ứng dụng công nghệ và các cơ sở dữ liệu quốc tế (PubMed, Scopus, ClinicalTrials) để tìm kiếm, phân tích và đánh giá tài liệu chuyên sâu về ứng dụng sinh học tế bào gốc trong nha khoa tái sinh.</p>
+                                <p><strong>📝 Tóm tắt cách làm:</strong> Xác định bộ từ khóa (sử dụng toán tử Boolean), tìm kiếm và chọn lọc nguồn từ các tạp chí Q1, giáo trình y khoa kinh điển. Lập bảng phân tích đánh giá định tính, định lượng và độ tin cậy của phương pháp nghiên cứu.</p>
+                            </div>
+                            <div class="flex items-center justify-between pt-2 text-[11px]">
+                                <span class="text-slate-500 bg-slate-100 px-2 py-0.5 rounded">PDF đính kèm</span>
+                                <span class="text-brand-600 font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Xem File ➔</span>
                             </div>
                         </div>
                     </div>
 
-                    <div onclick="openModal('Bài Thực Hành Số 3: Cơ Sở Dữ Liệu Nha Chu', 'bai3.pdf')" class="group glass-card overflow-hidden rounded-3xl cursor-pointer reveal" style="transition-delay: 200ms;">
-                        <div class="relative h-56 w-full overflow-hidden bg-slate-200">
-                            <div class="absolute inset-0 bg-brand-500/10 mix-blend-multiply z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                            <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=500" alt="Báo cáo 3" class="h-full w-full object-cover opacity-80 grayscale group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700">
-                            <div class="absolute top-4 left-4 z-20 rounded-md bg-white/90 backdrop-blur-md border border-slate-200 px-3 py-1 font-mono text-[10px] font-bold uppercase text-slate-900 tracking-wider shadow-sm">BÀI 03</div>
+                    <div onclick="openModal('Bài tập 3: Kỹ năng Prompt Engineering với AI', 'bai3.pdf')" class="group glass-card overflow-hidden rounded-3xl cursor-pointer reveal" style="transition-delay: 100ms;">
+                        <div class="relative h-48 w-full overflow-hidden bg-slate-200">
+                            <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=600" alt="Báo cáo 3" class="h-full w-full object-cover opacity-80 grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500">
+                            <div class="absolute top-3 left-3 z-20 rounded-md bg-white/95 px-2 py-1 font-mono text-[9px] font-bold text-slate-900 shadow-sm">BÀI TẬP 3</div>
                         </div>
-                        <div class="p-6 space-y-3">
-                            <h3 class="font-sans text-xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors">CSDL Nha Chu</h3>
-                            <p class="text-sm text-slate-600 line-clamp-2 leading-relaxed">Thiết kế thực thể liên kết, quản lý đơn thuốc điện tử và phác đồ chỉnh nha phức tạp bằng mô hình số.</p>
-                            <div class="flex items-center justify-between pt-4 border-t border-slate-200 mt-4">
-                                <span class="text-xs text-slate-500 bg-slate-100 px-2 py-1 rounded">Format: PDF</span>
-                                <span class="text-xs text-brand-600 font-bold tracking-widest uppercase flex items-center gap-1 group-hover:translate-x-1 transition-transform">Xem File <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></span>
+                        <div class="p-5 space-y-2">
+                            <h3 class="font-sans text-base font-bold text-slate-900 group-hover:text-brand-600 transition-colors">Bài 3: Kỹ năng Prompt Engineering</h3>
+                            <div class="text-xs text-slate-600 space-y-1 pt-1 border-t border-slate-100">
+                                <p><strong>🎯 Mục tiêu:</strong> Phát triển kỹ năng viết câu lệnh (prompt) hiệu quả để tận dụng tối đa khả năng của các mô hình ngôn ngữ lớn (LLMs) trong việc học tập lý luận và tổng hợp kiến thức phức tạp.</p>
+                                <p><strong>📝 Tóm tắt cách làm:</strong> Thiết lập và thử nghiệm các phiên bản prompt từ cơ bản đến nâng cao. Áp dụng kỹ thuật Role Prompting (gán vai trò), Chain-of-Thought (chuỗi tư duy) và Few-shot Examples để điều hướng AI tạo ra đáp án sắc bén.</p>
+                            </div>
+                            <div class="flex items-center justify-between pt-2 text-[11px]">
+                                <span class="text-slate-500 bg-slate-100 px-2 py-0.5 rounded">PDF đính kèm</span>
+                                <span class="text-brand-600 font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Xem File ➔</span>
                             </div>
                         </div>
                     </div>
 
-                    <div onclick="openModal('Bài Thực Hành Số 4: Giao Diện Chẩn Đoán Hình Ảnh', 'bai4.pdf')" class="group glass-card overflow-hidden rounded-3xl cursor-pointer reveal">
-                        <div class="relative h-56 w-full overflow-hidden bg-slate-200">
-                            <div class="absolute inset-0 bg-brand-500/10 mix-blend-multiply z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                            <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&q=80&w=500" alt="Báo cáo 4" class="h-full w-full object-cover opacity-80 grayscale group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700">
-                            <div class="absolute top-4 left-4 z-20 rounded-md bg-white/90 backdrop-blur-md border border-slate-200 px-3 py-1 font-mono text-[10px] font-bold uppercase text-slate-900 tracking-wider shadow-sm">BÀI 04</div>
+                    <div onclick="openModal('Bài tập 4: Giao tiếp và hợp tác trực tuyến', 'bai4.pdf')" class="group glass-card overflow-hidden rounded-3xl cursor-pointer reveal">
+                        <div class="relative h-48 w-full overflow-hidden bg-slate-200">
+                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=600" alt="Báo cáo 4" class="h-full w-full object-cover opacity-80 grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500">
+                            <div class="absolute top-3 left-3 z-20 rounded-md bg-white/95 px-2 py-1 font-mono text-[9px] font-bold text-slate-900 shadow-sm">BÀI TẬP 4</div>
                         </div>
-                        <div class="p-6 space-y-3">
-                            <h3 class="font-sans text-xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors">Chẩn Đoán Hình Ảnh</h3>
-                            <p class="text-sm text-slate-600 line-clamp-2 leading-relaxed">Xây dựng UI/UX bảng điều khiển theo dõi hệ thống phim chụp X-Quang chóp răng và Panorama.</p>
-                            <div class="flex items-center justify-between pt-4 border-t border-slate-200 mt-4">
-                                <span class="text-xs text-slate-500 bg-slate-100 px-2 py-1 rounded">Format: PDF</span>
-                                <span class="text-xs text-brand-600 font-bold tracking-widest uppercase flex items-center gap-1 group-hover:translate-x-1 transition-transform">Xem File <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></span>
+                        <div class="p-5 space-y-2">
+                            <h3 class="font-sans text-base font-bold text-slate-900 group-hover:text-brand-600 transition-colors">Bài 4: Hợp tác trong môi trường số</h3>
+                            <div class="text-xs text-slate-600 space-y-1 pt-1 border-t border-slate-100">
+                                <p><strong>🎯 Mục tiêu:</strong> Ứng dụng thành thạo các công cụ đám mây để quản lý tiến độ dự án, chia sẻ dữ liệu và làm việc nhóm trực tuyến hiệu quả trong dự án nhóm y khoa.</p>
+                                <p><strong>📝 Tóm tắt cách làm:</strong> Thiết lập bảng Kanban trên Trello để quản lý nhiệm vụ, sử dụng Google Docs để đồng soạn thảo tài liệu (theo dõi lịch sử chỉnh sửa), tiến hành họp nhóm qua Google Meet và tổ chức lưu trữ tệp tin trên Google Drive.</p>
+                            </div>
+                            <div class="flex items-center justify-between pt-2 text-[11px]">
+                                <span class="text-slate-500 bg-slate-100 px-2 py-0.5 rounded">PDF đính kèm</span>
+                                <span class="text-brand-600 font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Xem File ➔</span>
                             </div>
                         </div>
                     </div>
 
-                    <div class="group glass-card overflow-hidden rounded-3xl reveal" style="transition-delay: 100ms;">
-                        <div class="relative h-56 w-full overflow-hidden bg-slate-200 cursor-pointer" onclick="openModal('Bài Thực Hành Số 5: Homo Sapiens (PDF)', 'bai5.pdf')">
-                            <div class="absolute inset-0 bg-brand-500/10 mix-blend-multiply z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                            <img src="https://images.unsplash.com/photo-1599839619722-39751411ea63?auto=format&fit=crop&q=80&w=500" alt="Báo cáo 5" class="h-full w-full object-cover opacity-80 grayscale group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700">
-                            <div class="absolute top-4 left-4 z-20 rounded-md bg-white/90 backdrop-blur-md border border-slate-200 px-3 py-1 font-mono text-[10px] font-bold uppercase text-slate-900 tracking-wider shadow-sm">BÀI 05</div>
+                    <div class="group glass-card overflow-hidden rounded-3xl reveal" style="transition-delay: 50ms;">
+                        <div class="relative h-48 w-full overflow-hidden bg-slate-200 cursor-pointer" onclick="openModal('Bài tập 5: Sáng tạo nội dung số bằng AI', 'bai5.pdf')">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600" alt="Báo cáo 5" class="h-full w-full object-cover opacity-80 grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500">
+                            <div class="absolute top-3 left-3 z-20 rounded-md bg-white/95 px-2 py-1 font-mono text-[9px] font-bold text-slate-900 shadow-sm">BÀI TẬP 5</div>
                         </div>
-                        <div class="p-6 space-y-3">
-                            <h3 class="font-sans text-xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors">Tiến Trình Homo Sapiens</h3>
-                            <p class="text-sm text-slate-600 line-clamp-2 leading-relaxed">Đề tài tiến trình Nhân chủng học & Lịch sử tiến hóa sinh học định hình con người hiện đại.</p>
+                        <div class="p-5 space-y-2">
+                            <h3 class="font-sans text-base font-bold text-slate-900 group-hover:text-brand-600 transition-colors">Bài 5: Sáng tạo nội dung số</h3>
+                            <div class="text-xs text-slate-600 space-y-1 pt-1 border-t border-slate-100">
+                                <p><strong>🎯 Mục tiêu:</strong> Kết hợp chuỗi đa nền tảng AI tạo sinh để tự động hóa toàn bộ quy trình thiết kế bài thuyết trình khoa học về sách lược sử loài người.</p>
+                                <p><strong>📝 Tóm tắt cách làm:</strong> Dùng NotebookLM đọc hiểu trích xuất dữ liệu gốc; dùng Gemini Pro xây dựng cấu trúc kịch bản và prompt thiết kế; cuối cùng tích hợp vào Gamma.app để tự động dàn trang nội dung và sinh hình ảnh minh họa thị giác trực quan.</p>
+                            </div>
                             
-                            <div class="flex flex-col gap-3 pt-4 border-t border-slate-200 mt-4">
-                                <div onclick="openModal('Bài Thực Hành Số 5: Homo Sapiens (PDF)', 'bai5.pdf')" class="flex items-center justify-between cursor-pointer group/btn p-2 -mx-2 rounded-lg hover:bg-brand-50 transition-colors">
-                                    <span class="text-xs text-slate-500 bg-white border border-slate-200 px-2 py-1 rounded">Format: PDF</span>
-                                    <span class="text-xs text-brand-600 font-bold tracking-widest uppercase flex items-center gap-1 group-hover/btn:translate-x-1 transition-transform">Xem PDF <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></span>
+                            <div class="flex flex-col gap-2 pt-2 text-[11px] border-t border-slate-100 mt-2">
+                                <div onclick="openModal('Bài tập 5: Sáng tạo nội dung số (PDF)', 'bai5.pdf')" class="flex items-center justify-between cursor-pointer group/btn p-1 rounded hover:bg-brand-50 transition-colors">
+                                    <span class="text-slate-500 bg-white border border-slate-200 px-1.5 py-0.5 rounded">Định dạng: PDF</span>
+                                    <span class="text-brand-600 font-bold group-hover/btn:translate-x-1 transition-transform">Xem tệp PDF ➔</span>
                                 </div>
-                                <div onclick="openModal('Bài Thực Hành Số 5: Homo Sapiens (PPT)', 'bai5_ppt.pdf')" class="flex items-center justify-between cursor-pointer group/btn p-2 -mx-2 rounded-lg hover:bg-indigo-50 transition-colors">
-                                    <span class="text-xs text-slate-500 bg-white border border-slate-200 px-2 py-1 rounded">Format: PPT</span>
-                                    <span class="text-xs text-indigo-600 font-bold tracking-widest uppercase flex items-center gap-1 group-hover/btn:translate-x-1 transition-transform">Xem PPT <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></span>
+                                <div onclick="openModal('Bài tập 5: Sáng tạo nội dung số (PPT)', 'bai5_ppt.pdf')" class="flex items-center justify-between cursor-pointer group/btn p-1 rounded hover:bg-indigo-50 transition-colors">
+                                    <span class="text-slate-500 bg-white border border-slate-200 px-1.5 py-0.5 rounded">Định dạng: PPT</span>
+                                    <span class="text-indigo-600 font-bold group-hover/btn:translate-x-1 transition-transform">Xem slide PPT ➔</span>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <div onclick="openModal('Bài Thực Hành Số 6: Nghiệm Thu Đồ Án Lâm Sàng', 'bai6.pdf')" class="group glass-card overflow-hidden rounded-3xl cursor-pointer reveal" style="transition-delay: 200ms;">
-                        <div class="relative h-56 w-full overflow-hidden bg-slate-200">
-                            <div class="absolute inset-0 bg-brand-500/10 mix-blend-multiply z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=500" alt="Báo cáo 6" class="h-full w-full object-cover opacity-80 grayscale group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700">
-                            <div class="absolute top-4 left-4 z-20 rounded-md bg-white/90 backdrop-blur-md border border-slate-200 px-3 py-1 font-mono text-[10px] font-bold uppercase text-slate-900 tracking-wider shadow-sm">BÀI 06</div>
+                    <div onclick="openModal('Bài tập 6: Đạo đức và liêm chính khi sử dụng AI', 'bai6.pdf')" class="group glass-card overflow-hidden rounded-3xl cursor-pointer reveal" style="transition-delay: 100ms;">
+                        <div class="relative h-48 w-full overflow-hidden bg-slate-200">
+                            <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=600" alt="Báo cáo 6" class="h-full w-full object-cover opacity-80 grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500">
+                            <div class="absolute top-3 left-3 z-20 rounded-md bg-white/95 px-2 py-1 font-mono text-[9px] font-bold text-slate-900 shadow-sm">BÀI TẬP 6</div>
                         </div>
-                        <div class="p-6 space-y-3">
-                            <h3 class="font-sans text-xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors">Nghiệm Thu Đồ Án</h3>
-                            <p class="text-sm text-slate-600 line-clamp-2 leading-relaxed">Tổng kết, đánh giá hiệu năng ứng dụng và đề xuất giải pháp cải tiến số hóa sơ đồ răng toàn hàm.</p>
-                            <div class="flex items-center justify-between pt-4 border-t border-slate-200 mt-4">
-                                <span class="text-xs text-slate-500 bg-slate-100 px-2 py-1 rounded">Format: PDF</span>
-                                <span class="text-xs text-brand-600 font-bold tracking-widest uppercase flex items-center gap-1 group-hover:translate-x-1 transition-transform">Xem File <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></span>
+                        <div class="p-5 space-y-2">
+                            <h3 class="font-sans text-base font-bold text-slate-900 group-hover:text-brand-600 transition-colors">Bài 6: An toàn & liêm chính học thuật</h3>
+                            <div class="text-xs text-slate-600 space-y-1 pt-1 border-t border-slate-100">
+                                <p><strong>🎯 Mục tiêu:</strong> Thấu hiểu ranh giới phân định rõ ràng giữa hỗ trợ công nghệ và gian lận học thuật, xây dựng ý thức sử dụng AI minh bạch và tôn trọng sở hữu trí tuệ.</p>
+                                <p><strong>📝 Tóm tắt cách làm:</strong> Nghiên cứu chính sách AI, dùng prompt thử nghiệm tạo dàn ý bài luận. Chú trọng bước kiểm chứng chéo thông tin (Fact-check), biên tập nội dung theo văn phong cá nhân và lập thiết kế infographic tuyên truyền quy tắc đạo đức.</p>
+                            </div>
+                            <div class="flex items-center justify-between pt-2 text-[11px]">
+                                <span class="text-slate-500 bg-slate-100 px-2 py-0.5 rounded">PDF đính kèm</span>
+                                <span class="text-brand-600 font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Xem File ➔</span>
                             </div>
                         </div>
                     </div>
@@ -297,116 +341,99 @@
             </div>
         </section>
 
-        <section id="ky-nang" class="py-24 px-6 border-t border-slate-200">
+        <section id="ky-nang" class="py-20 px-6 border-t border-slate-200 bg-white">
             <div class="mx-auto max-w-5xl">
                 <div class="mb-12 text-center reveal">
                     <p class="font-mono text-xs tracking-[0.3em] text-brand-600 uppercase">// Professional Skills</p>
-                    <h2 class="font-sans text-3xl font-bold text-slate-900 sm:text-4xl mt-3">Năng Lực Cốt Lõi</h2>
+                    <h2 class="font-sans text-3xl font-bold text-slate-900 sm:text-4xl mt-3">Năng Lực Cốt Lõi Tích Lũy</h2>
                 </div>
                 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div class="glass-card p-8 rounded-3xl reveal">
-                        <h3 class="text-xl font-bold text-slate-900 mb-6 flex items-center gap-3">
-                            <span class="w-2 h-6 bg-brand-500 rounded-full"></span> Kỹ Năng Y Khoa
+                    <div class="glass-card p-6 rounded-3xl reveal">
+                        <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+                            <span class="w-1.5 h-5 bg-brand-500 rounded-full"></span> Năng lực số chuyên ngành
                         </h3>
-                        <div class="space-y-5">
+                        <div class="space-y-4 text-xs">
                             <div>
-                                <div class="flex justify-between text-sm mb-1"><span class="text-slate-700">Chẩn đoán hình ảnh (X-Quang, CT Cone Beam)</span><span class="text-brand-600 font-bold">90%</span></div>
-                                <div class="w-full bg-slate-200 rounded-full h-1.5"><div class="bg-brand-500 h-1.5 rounded-full w-[90%]"></div></div>
+                                <div class="flex justify-between mb-1"><span class="text-slate-700">Khai thác dữ liệu Y khoa & Chẩn đoán hình ảnh số</span><span class="text-brand-600 font-bold">90%</span></div>
+                                <div class="w-full bg-slate-200 rounded-full h-1"><div class="bg-brand-500 h-1 rounded-full w-[90%]"></div></div>
                             </div>
                             <div>
-                                <div class="flex justify-between text-sm mb-1"><span class="text-slate-700">Nha chu & Phục hình răng</span><span class="text-brand-600 font-bold">85%</span></div>
-                                <div class="w-full bg-slate-200 rounded-full h-1.5"><div class="bg-brand-500 h-1.5 rounded-full w-[85%]"></div></div>
+                                <div class="flex justify-between mb-1"><span class="text-slate-700">Sáng tạo nội dung khoa học đa phương tiện</span><span class="text-brand-600 font-bold">95%</span></div>
+                                <div class="w-full bg-slate-200 rounded-full h-1"><div class="bg-brand-500 h-1 rounded-full w-[95%]"></div></div>
                             </div>
                             <div>
-                                <div class="flex justify-between text-sm mb-1"><span class="text-slate-700">Nghiên cứu khoa học & Báo cáo</span><span class="text-brand-600 font-bold">95%</span></div>
-                                <div class="w-full bg-slate-200 rounded-full h-1.5"><div class="bg-brand-500 h-1.5 rounded-full w-[95%]"></div></div>
+                                <div class="flex justify-between mb-1"><span class="text-slate-700">An toàn thông tin bệnh án & Liêm chính nghiên cứu</span><span class="text-brand-600 font-bold">85%</span></div>
+                                <div class="w-full bg-slate-200 rounded-full h-1"><div class="bg-brand-500 h-1 rounded-full w-[85%]"></div></div>
                             </div>
                         </div>
                     </div>
 
-                    <div class="glass-card p-8 rounded-3xl reveal" style="transition-delay: 150ms;">
-                        <h3 class="text-xl font-bold text-slate-900 mb-6 flex items-center gap-3">
-                            <span class="w-2 h-6 bg-indigo-500 rounded-full"></span> Kỹ Năng Mềm
+                    <div class="glass-card p-6 rounded-3xl reveal" style="transition-delay: 100ms;">
+                        <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+                            <span class="w-1.5 h-5 bg-indigo-500 rounded-full"></span> Kỹ năng mềm bổ trợ
                         </h3>
-                        <div class="flex flex-wrap gap-3">
-                            <span class="px-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-700 hover:border-brand-400 transition-colors">Tư duy phản biện (Critical Thinking)</span>
-                            <span class="px-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-700 hover:border-brand-400 transition-colors">Tâm lý học bệnh nhân</span>
-                            <span class="px-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-700 hover:border-brand-400 transition-colors">Quản lý thời gian & Cường độ áp lực</span>
-                            <span class="px-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-700 hover:border-brand-400 transition-colors">Làm việc nhóm lâm sàng</span>
+                        <div class="flex flex-wrap gap-2 text-xs">
+                            <span class="px-3 py-1.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-700">Tư duy phản biện (Critical Thinking)</span>
+                            <span class="px-3 py-1.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-700">Làm việc nhóm số từ xa</span>
+                            <span class="px-3 py-1.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-700">Quản lý thời gian & Áp lực lâm sàng</span>
+                            <span class="px-3 py-1.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-700">Tâm lý học giao tiếp bệnh nhân</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="muc-tieu" class="min-h-screen flex flex-col items-center justify-center border-t border-slate-200 bg-white/50 px-6 py-24 relative overflow-hidden">
-            <div class="mx-auto max-w-5xl text-center space-y-12 relative z-10">
-                
-                <div class="space-y-4 reveal">
-                    <p class="font-mono text-xs tracking-[0.3em] text-brand-600 uppercase">// MY VISION & FUTURE MISSION</p>
-                    <h2 class="font-sans text-4xl font-bold text-slate-900 sm:text-5xl">Lộ Trình Phát Triển</h2>
-                    <p class="text-base leading-relaxed text-slate-600 max-w-2xl mx-auto">
-                        Kế hoạch dài hạn của tôi được định hướng rõ ràng qua 3 giai đoạn cốt lõi, kết hợp chuyên môn y khoa nền tảng với tư duy quản trị & công nghệ y tế hiện đại.
-                    </p>
+        <section id="tong-ket" class="py-20 px-6 border-t border-slate-200 bg-slate-50/50">
+            <div class="mx-auto max-w-5xl">
+                <div class="mb-12 text-center reveal">
+                    <p class="font-mono text-xs tracking-[0.3em] text-brand-600 uppercase">// FINAL REFLECTION</p>
+                    <h2 class="font-sans text-3xl font-bold text-slate-900 sm:text-4xl mt-2">Trang Tổng Kết Dự Án Portfolio</h2>
+                    <p class="mx-auto text-xs text-slate-600 max-w-xl mt-2">Đánh giá hành trình học tập, đúc kết kinh nghiệm kỹ thuật số và thách thức đã vượt qua.</p>
                 </div>
                 
-                <div class="grid grid-cols-1 gap-6 md:grid-cols-3 pt-8">
-                    <div class="glass-card p-8 rounded-3xl flex flex-col items-center text-center space-y-5 reveal">
-                        <div class="h-16 w-16 rounded-2xl bg-brand-100 border border-brand-200 flex items-center justify-center text-brand-600 text-2xl font-bold shadow-sm">
-                            01
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="glass-card p-6 rounded-3xl reveal space-y-4">
+                        <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                            <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                            Trải Nghiệm & Kỹ Năng Tích Lũy
+                        </h3>
+                        <div class="text-xs text-slate-600 space-y-3 leading-relaxed">
+                            <p>
+                                <strong class="text-slate-900 block mb-0.5">💡 Chia sẻ trải nghiệm & Cảm nhận:</strong>
+                                Quá trình xây dựng và tự tay hoàn thành dự án Portfolio này là một trải nghiệm học tập vô cùng sâu sắc. Nó giúp tôi rèn luyện được tư duy hệ thống, biết cách lưu trữ tài nguyên dữ liệu thông minh và nhận thức rõ tầm quan trọng của việc chuyển đổi số ngành Y tế.
+                            </p>
+                            <p>
+                                <strong class="text-slate-900 block mb-0.5">📚 Kiến thức & Kỹ năng quan trọng nhất:</strong>
+                                Qua các bài tập, tôi đã đúc kết được kỹ năng quản trị và khai thác thông tin khoa học tin cậy, nguyên tắc sử dụng không gian mạng an toàn và đặc biệt là năng lực sáng tạo nội dung truyền thông y tế số hóa chuẩn mực.
+                            </p>
                         </div>
-                        <h4 class="text-xl font-bold text-slate-900">Giai Đoạn Nền Tảng</h4>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Hoàn thành xuất sắc chương trình Bác sĩ Răng Hàm Mặt tại ĐHQGHN, nắm vững kiến thức cơ sở và thuần thục 100% các kỹ năng tiền lâm sàng.
-                        </p>
                     </div>
 
-                    <div class="glass-card p-8 rounded-3xl flex flex-col items-center text-center space-y-5 reveal" style="transition-delay: 150ms;">
-                        <div class="h-16 w-16 rounded-2xl bg-indigo-100 border border-indigo-200 flex items-center justify-center text-indigo-600 text-2xl font-bold shadow-sm">
-                            02
+                    <div class="glass-card p-6 rounded-3xl reveal space-y-4" style="transition-delay: 100ms;">
+                        <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                            <svg class="w-5 h-5 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            Điểm Tâm Đắc & Thách Thức
+                        </h3>
+                        <div class="text-xs text-slate-600 space-y-3 leading-relaxed">
+                            <p>
+                                <strong class="text-slate-900 block mb-0.5">❤️ Điểm cảm thấy tâm đắc nhất:</strong>
+                                Tôi rất tự hào khi tích hợp thành công toàn bộ hệ thống báo cáo chuyên ngành Răng Hàm Mặt của mình vào một nền tảng Web có giao diện trực quan, khoa học, có tính tương tác cao để chia sẻ học thuật dễ dàng với đồng nghiệp hay giảng viên.
+                            </p>
+                            <p>
+                                <strong class="text-slate-900 block mb-0.5">⚠️ Thách thức đối mặt & Giải pháp:</strong>
+                                Thách thức lớn nhất là việc tóm tắt, cô đọng nội dung chuyên môn từ các bài tập lớn vào giao diện card sao cho ngắn gọn mà không mất ý chính. Đồng thời, việc cân bằng quỹ thời gian xây dựng mã nguồn web song song với lịch trực lâm sàng dày đặc tại bệnh viện cũng là bài toán khó mà tôi đã kiên trì vượt qua.
+                            </p>
                         </div>
-                        <h4 class="text-xl font-bold text-slate-900">Tu Nghiệp Chuyên Sâu</h4>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Tham gia các khóa đào tạo quốc tế về chỉnh nha thẩm mỹ. Ứng dụng công nghệ AI và số hóa trong chẩn đoán, lên phác đồ điều trị.
-                        </p>
                     </div>
-
-                    <div class="glass-card p-8 rounded-3xl flex flex-col items-center text-center space-y-5 reveal" style="transition-delay: 300ms;">
-                        <div class="h-16 w-16 rounded-2xl bg-emerald-100 border border-emerald-200 flex items-center justify-center text-emerald-600 text-2xl font-bold shadow-sm">
-                            03
-                        </div>
-                        <h4 class="text-xl font-bold text-slate-900">Tự Chủ Doanh Nghiệp</h4>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Thành lập và điều hành chuỗi cơ sở nha khoa độc lập, thiết lập chuẩn mực dịch vụ chất lượng cao với triết lý: "Lấy bệnh nhân làm trung tâm".
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="lien-he" class="py-24 px-6 border-t border-slate-200">
-            <div class="mx-auto max-w-4xl text-center reveal">
-                <h2 class="font-sans text-3xl font-bold text-slate-900 sm:text-4xl mb-4">Kết Nối Với Tôi</h2>
-                <p class="text-slate-600 mb-10">Mở rộng cơ hội hợp tác, nghiên cứu khoa học hoặc trao đổi chuyên môn y khoa.</p>
-                
-                <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
-                    <a href="mailto:nguyenthinhung@example.com" class="flex items-center gap-3 px-8 py-4 rounded-full glass-card hover:bg-white text-slate-900 font-semibold w-full sm:w-auto justify-center group shadow-sm">
-                        <svg class="w-5 h-5 text-brand-600 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                        Email Trực Tiếp
-                    </a>
-                    <a href="#" class="flex items-center gap-3 px-8 py-4 rounded-full glass-card hover:bg-white text-slate-900 font-semibold w-full sm:w-auto justify-center group shadow-sm">
-                        <svg class="w-5 h-5 text-indigo-600 group-hover:scale-110 transition-transform" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                        LinkedIn Profile
-                    </a>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="border-t border-slate-200 bg-slate-100 py-10 text-center text-sm text-slate-500 font-mono">
-        <p class="mb-2">© 2026 Crafted with Minimalism & Precision.</p>
-        <p>Built for <strong class="text-slate-700 font-sans font-bold">NGUYỄN THỊ NHUNG</strong>.</p>
+    <footer class="border-t border-slate-200 bg-slate-100 py-8 text-center text-xs text-slate-500 font-mono">
+        <p class="mb-1">© 2026 Crafted with Minimalism & Precision.</p>
+        <p>Built for academic evaluation | <strong class="text-slate-700 font-sans font-bold">NGUYỄN THỊ NHUNG</strong>.</p>
     </footer>
 
     <div id="pdfModal" class="fixed inset-0 z-50 hidden bg-slate-900/80 backdrop-blur-md p-4 md:p-8 transition-opacity duration-300 opacity-0">
@@ -434,21 +461,18 @@
     </div>
 
     <script>
-        // Xử lý mở tài liệu với Animation
         function openModal(title, path) {
             const modal = document.getElementById('pdfModal');
             const content = document.getElementById('modalContent');
             const loader = document.getElementById('pdfLoader');
             
             document.getElementById('modalTitle').innerText = title;
-            loader.style.display = 'flex'; // Hiện loader
+            loader.style.display = 'flex';
             document.getElementById('pdfViewer').src = path;
             
-            // Hiển thị modal
             modal.classList.remove('hidden');
             document.body.style.overflow = 'hidden';
             
-            // Trigger animation
             setTimeout(() => {
                 modal.classList.remove('opacity-0');
                 content.classList.remove('scale-95');
@@ -456,7 +480,6 @@
             }, 10);
         }
 
-        // Đóng tài liệu với Animation
         function closeModal() {
             const modal = document.getElementById('pdfModal');
             const content = document.getElementById('modalContent');
@@ -472,14 +495,12 @@
             }, 300);
         }
 
-        // Hỗ trợ đóng nhanh Modal bằng phím tắt ESC
         window.addEventListener('keydown', function(e) {
             if (e.key === 'Escape' && !document.getElementById('pdfModal').classList.contains('hidden')) {
                 closeModal();
             }
         });
 
-        // Script cho Scroll Reveal (Hiệu ứng cuộn trang)
         document.addEventListener('DOMContentLoaded', () => {
             const reveals = document.querySelectorAll('.reveal');
             
@@ -496,7 +517,7 @@
             }
             
             window.addEventListener('scroll', revealOnScroll);
-            revealOnScroll(); // Trigger 1 lần lúc mới load trang
+            revealOnScroll();
         });
     </script>
 </body>
